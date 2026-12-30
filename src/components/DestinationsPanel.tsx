@@ -19,7 +19,9 @@ const iconById: Record<string, ExpandingCardItem['icon']> = {
   mexico: <Pyramid className="size-6" aria-hidden="true" />,
   peru: <Mountain className="size-6" aria-hidden="true" />,
   polonia: <Building2 className="size-6" aria-hidden="true" />,
+  portugal: <Landmark className="size-6" aria-hidden="true" />,
   suiza: <Snowflake className="size-6" aria-hidden="true" />,
+  escocia: <Landmark className="size-6" aria-hidden="true" />,
 };
 
 const continentOrder = ['América', 'Europa', 'Asia'];

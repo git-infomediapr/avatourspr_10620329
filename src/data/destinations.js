@@ -1,12 +1,5 @@
 export const destinations = [
   {
-    id: 'argentina-iguazu',
-    country: 'Argentina',
-    title: 'Cataratas del Iguazú',
-    subtitle: 'Una de las maravillas naturales del mundo, entre selva y cascadas.',
-    image: '/destinos/1786375133568-tx1cvre.webp',
-  },
-  {
     id: 'croatia-dubrovnik',
     country: 'Croacia',
     title: 'Dubrovnik',
@@ -28,18 +21,18 @@ export const destinations = [
     image: '/destinos/1786375135592-e7eab97.webp',
   },
   {
-    id: 'mexico-chichen',
-    country: 'México',
-    title: 'Chichén Itzá',
-    subtitle: 'La pirámide de Kukulcán, legado maya patrimonio de la humanidad.',
-    image: '/destinos/1786375135788-lt5b1g7.webp',
-  },
-  {
     id: 'poland-warsaw',
     country: 'Polonia',
     title: 'Varsovia · Stare Miasto',
     subtitle: 'Plaza del Castillo y la Columna de Segismundo al atardecer.',
     image: '/destinos/1786375135989-0mqdvoa.webp',
+  },
+  {
+    id: 'portugal-lisbon',
+    country: 'Portugal',
+    title: 'Lisboa, Óbidos, Aveiro, Valle del Duero',
+    subtitle: 'Descubre los tesoros de Portugal: ciudades históricas y paisajes impresionantes.',
+    image: '/proximos-destinos/Portugal.jpg',
   },
   {
     id: 'switzerland-alps',
